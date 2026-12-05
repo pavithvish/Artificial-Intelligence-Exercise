@@ -33,3 +33,18 @@ A Python-based Fuzzy Logic system that automatically adjusts light bulb brightne
 
 This repository documents my learning journey and practical experience in Artificial Intelligence.
 
+## AI Tool Acknowledgement
+
+This practical exercise was completed with the assistance of AI tools, which supported my learning process, coding implementation, troubleshooting and understanding of fuzzy logic concepts.
+
+I used AI as a learning assistant to:
+- Understand fuzzy logic concepts and membership functions.
+- Develop and review Python implementation.
+- Understand fuzzy rule evaluation and defuzzification.
+- Troubleshoot coding errors.
+- Interpret the results and improve my understanding of the system.
+
+The implementation, testing and review process helped me gain practical exposure to Artificial Intelligence techniques and Python programming.
+
+**Note:** AI tools were used as learning support throughout this exercise. The project was completed as part of my academic learning journey.
+
